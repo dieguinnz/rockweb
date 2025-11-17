@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Subgêneros do Rock</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #0d0d0d;
+        color: #fff;
+        line-height: 1.6;
+    }
+
+    header {
+        background: linear-gradient(90deg, #ff004c, #6500ff);
+        padding: 25px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        color: #fff;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffd500;
+    }
+
+    main {
+        padding: 40px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    h2 {
+        margin-bottom: 30px;
+        color: #ffd500;
+        border-bottom: 2px solid #ff004c;
+        padding-bottom: 10px;
+        text-align: center;
+        font-size: 2.2rem;
+    }
+
+    h3 {
+        color: #ffd500;
+        margin: 25px 0 15px;
+        font-size: 1.5rem;
+    }
+
+    p {
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+
+    /* Grid de Subgêneros */
+    .grid-subgeneros {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .subgenero-card {
+        background: #1a1a1a;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0px 0px 15px rgba(255, 0, 76, 0.2);
+        transition: 0.3s;
+    }
+
+    .subgenero-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 0px 25px rgba(255, 0, 76, 0.4);
+    }
+
+    .subgenero-imagem {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-bottom: 3px solid #ff004c;
+    }
+
+    .subgenero-conteudo {
+        padding: 20px;
+    }
+
+    .subgenero-titulo {
+        color: #ffd500;
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+        border-left: 4px solid #ff004c;
+        padding-left: 10px;
+    }
+
+    .subgenero-info {
+        color: #ccc;
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+        font-style: italic;
+    }
+
+    .subgenero-descricao {
+        color: #eee;
+        font-size: 0.95rem;
+        margin-bottom: 15px;
+    }
+
+    .bandas-representativas {
+        color: #ffa500;
+        font-size: 0.9rem;
+        margin-top: 10px;
+    }
+
+    .destaque {
+        background: linear-gradient(135deg, #1a1a1a, #2a1a2a);
+        border: 1px solid #ff004c;
+    }
+
+    footer {
+        margin-top: 50px;
+        text-align: center;
+        padding: 20px;
+        background: #111;
+        color: #aaa;
+    }
+
+    /* Legenda das imagens */
+    .legenda-imagem {
+        color: #aaa;
+        font-style: italic;
+        margin-top: 8px;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+
+    .container-imagem {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .imagem-conteudo {
+        width: 100%;
+        max-width: 800px;
+        border-radius: 10px;
+        margin: 10px 0;
+        box-shadow: 0 0 20px rgba(255, 0, 76, 0.3);
+    }
+
+    @media (max-width: 768px) {
+        .grid-subgeneros {
+            grid-template-columns: 1fr;
+        }
+        
+        main {
+            padding: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Subgêneros do Rock</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rock_classico.html">Rock Clássico</a>
+        <a href="rock_moderno.html">Rock Moderno</a>
+        <a href="bandas.html">Bandas Icônicas</a>
+        <a href="subgeneros.html">Subgêneros</a>
+        <a href="contato.html">Contatos</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Explore a Diversidade do Rock</h2>
+    <p>O rock é um gênero musical incrivelmente diverso que se ramificou em dezenas de subgêneros ao longo de sua história. Cada um desses estilos desenvolveu características únicas, abordagens distintas e culturas próprias, refletindo diferentes épocas, regiões e atitudes. Descubra abaixo os principais subgêneros que moldaram e continuam a expandir o universo do rock.</p>
+
+    <div class="grid-subgeneros">
+        <!-- Punk Rock -->
+        <div class="subgenero-card destaque">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Sex_Pistols_in_Paradiso_-_Johnny_Rotten_%26_Steve_Jones.jpg" alt="Cena punk rock" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Punk Rock</h3>
+                <p class="subgenero-info">Anos 70 | Atitude DIY, Simplicidade e Rebeldia</p>
+                <p class="subgenero-descricao">Nascido como uma reação contra o excesso do rock mainstream dos anos 70, o punk rock valorizava a simplicidade, a energia crua e uma atitude do-it-yourself (faça você mesmo). Caracteriza-se por músicas curtas, rápidas e diretas, com letras que frequentemente abordam temas sociais e políticos.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> Ramones, Sex Pistols, The Clash, The Stooges, Dead Kennedys</p>
+            </div>
+        </div>
+
+        <!-- Grunge -->
+        <div class="subgenero-card destaque">
+            <img src="https://media.gq-magazin.de/photos/636bc759a54730d987ab7b2b/3:2/w_3000,h_2000,c_limit/Grunge-Style-GQ.jpg" alt="Cena grunge de Seattle" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Grunge</h3>
+                <p class="subgenero-info">Final dos anos 80 e anos 90 | Raw, Melancólico e Autêntico</p>
+                <p class="subgenero-descricao">Originário de Seattle, o grunge combinava a energia do punk com a pesadez do metal, criando um som distorcido e melancólico. Caracterizava-se por letras introspectivas que exploravam alienação, apatia e angústia existencial, frequentemente contrastando versos suaves com refrões poderosos e distorcidos.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> Nirvana, Pearl Jam, Soundgarden, Alice in Chains, Stone Temple Pilots</p>
+            </div>
+        </div>
+
+        <!-- Heavy Metal -->
+        <div class="subgenero-card">
+            <img src="https://whiplash.net/imagens_promo_22/unsplash_live_band_flavio_gasperini.jpg" alt="Show de heavy metal" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Heavy Metal</h3>
+                <p class="subgenero-info">Anos 70 em diante | Poderoso, Virtuosístico e Épico</p>
+                <p class="subgenero-descricao">Caracterizado por guitarras distorcidas e poderosas, vocais intensos (que vão desde tons limpos até gritos agressivos), baterias complexas e baixo proeminente. O metal frequentemente explora temas como fantasia, mitologia, ocultismo e crítica social, com músicas que variam de estruturas simples a composições complexas e épicas.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> Black Sabbath, Iron Maiden, Judas Priest, Metallica, Megadeth</p>
+            </div>
+        </div>
+
+        <!-- Hard Rock -->
+        <div class="subgenero-card">
+            <img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/72d3/live/340cb5e0-eb1a-11ef-a819-277e390a7a08.jpg.webp" alt="Performance de hard rock" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Hard Rock</h3>
+                <p class="subgenero-info">Final dos anos 60 e anos 70 | Energético, Rítmico e Comercial</p>
+                <p class="subgenero-descricao">O hard rock é uma versão mais pesada e agressiva do rock tradicional, mantendo porém uma abordagem mais comercial e acessível que o heavy metal. Caracteriza-se por riffs de guitarra memoráveis, solos técnicos e uma atitude rebelde. É um dos subgêneros mais populares e duradouros do rock.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> Led Zeppelin, AC/DC, Guns N' Roses, Aerosmith, Deep Purple</p>
+            </div>
+        </div>
+
+        <!-- Indie Rock -->
+        <div class="subgenero-card">
+            <img src="https://akamai.sscdn.co/tb/letras-blog/wp-content/uploads/2019/08/813ba95-Arctic-Monkeys-1024x683.jpg" alt="Cena indie rock" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Indie Rock</h3>
+                <p class="subgenero-info">Anos 80 em diante | Alternativo, Autêntico e Experimental</p>
+                <p class="subgenero-descricao">Originalmente referia-se a bandas que produziam música independentemente de grandes gravadoras. O termo evoluiu para descrever um estilo caracterizado por abordagens menos convencionais à composição, produção e performance. O indie rock valoriza a autenticidade e frequentemente incorpora elementos de outros gêneros.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> Arcade Fire, The Strokes, Arctic Monkeys, The Smiths, The Shins</p>
+            </div>
+        </div>
+
+        <!-- Rock Alternativo -->
+        <div class="subgenero-card">
+            <img src="https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2022/05/03/1687533904-de19394-rem.jpg" alt="Show de rock alternativo" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Rock Alternativo</h3>
+                <p class="subgenero-info">Anos 80 e 90 | Diverso, Inovador e Não Convencional</p>
+                <p class="subgenero-descricao">Termo abrangente para a música rock que surgiu da cena underground dos anos 80 e se tornou popular nos anos 90. O rock alternativo é definido por sua rejeição às convenções do mainstream, abraçando uma ampla gama de sons, desde o pós-punk até o grunge, college rock e outros estilos.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> R.E.M., Radiohead, The Cure, Pixies, Sonic Youth</p>
+            </div>
+        </div>
+
+        <!-- Rock Progressivo -->
+        <div class="subgenero-card">
+            <img src="https://evertonmorrison.wordpress.com/wp-content/uploads/2015/06/yes-band.jpg" alt="Show de rock progressivo" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Rock Progressivo</h3>
+                <p class="subgenero-info">Final dos anos 60 e anos 70 | Complexo, Ambicioso e Artístico</p>
+                <p class="subgenero-descricao">Caracterizado por composições complexas, estruturas musicais não convencionais, virtuosismo técnico e letras frequentemente conceituais ou filosóficas. O prog rock frequentemente incorpora elementos da música clássica, jazz e world music, com músicas que podem se estender por vários minutos e até álbuns conceituais completos.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> Pink Floyd, Yes, Genesis, King Crimson, Rush</p>
+            </div>
+        </div>
+
+        <!-- Thrash Metal -->
+        <div class="subgenero-card">
+            <img src="https://whiplash.net/imagens_promo_22/depositphotos_421942738_metallica_cliff_por_buurserstraat38.jpg" alt="Performance de thrash metal" class="subgenero-imagem">
+            <div class="subgenero-conteudo">
+                <h3 class="subgenero-titulo">Thrash Metal</h3>
+                <p class="subgenero-info">Anos 80 | Agressivo, Rápido e Técnico</p>
+                <p class="subgenero-descricao">Subgênero do heavy metal que combina a agressividade e velocidade do punk com a complexidade técnica do metal. Caracteriza-se por riffs de guitarra rápidos e palm-muted, batidas de bateria velozes e agressivas, e letras que frequentemente abordam questões sociais e políticas.</p>
+                <p class="bandas-representativas"><strong>Bandas representativas:</strong> Metallica, Megadeth, Slayer, Anthrax, Testament</p>
+            </div>
+        </div>
+    </div>
+
+    <h3>A Evolução Constante do Rock</h3>
+    <p>A história do rock é marcada por uma contínua evolução e reinvenção. Desde os primeiros dias do rock and roll até os subgêneros mais recentes, cada nova onda trouxe inovações sonoras, atitudes distintas e novas formas de expressão. Esta diversidade é uma das grandes forças do rock, permitindo que ele permaneça relevante através das décadas enquanto atrai novas gerações de fãs e músicos.</p>
+
+    <div class="container-imagem">
+        <img src="https://cdn1023.clicrbs.com.br/wp-content/uploads/sites/2/2021/07/rock.jpg" alt="Diversidade de subgêneros do rock" class="imagem-conteudo">
+        <p class="legenda-imagem">A riqueza e diversidade dos subgêneros do rock refletem a capacidade do gênero de se adaptar e evoluir constantemente</p>
+    </div>
+
+    <h3>Fusões e Novas Direções</h3>
+    <p>Nos últimos anos, temos testemunhado uma crescente fusão entre o rock e outros gêneros, resultando em subgêneros como rap metal, folk rock e electronic rock. Esta tendência demonstra a versatilidade do rock e sua capacidade de absorver influências diversas enquanto mantém sua essência. O futuro do rock promete continuar esta tradição de inovação e experimentação.</p>
+</main>
+
+<footer><p>Rock Web - 2025 | Explorando a diversidade do rock</p></footer>
+
+</body>
+</html>

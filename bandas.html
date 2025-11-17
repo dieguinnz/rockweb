@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Bandas Icônicas</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #0d0d0d;
+        color: #fff;
+        line-height: 1.6;
+    }
+
+    header {
+        background: linear-gradient(90deg, #ff004c, #6500ff);
+        padding: 25px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        color: #fff;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffd500;
+    }
+
+    main {
+        padding: 40px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    h2 {
+        margin-bottom: 30px;
+        color: #ffd500;
+        border-bottom: 2px solid #ff004c;
+        padding-bottom: 10px;
+        text-align: center;
+        font-size: 2.2rem;
+    }
+
+    h3 {
+        color: #ffd500;
+        margin: 25px 0 15px;
+        font-size: 1.5rem;
+    }
+
+    h4 {
+        color: #ffd500;
+        margin: 20px 0 10px;
+    }
+
+    p {
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+
+    /* Grid de Bandas */
+    .grid-bandas {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .banda-card {
+        background: #1a1a1a;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0px 0px 15px rgba(255, 0, 76, 0.2);
+        transition: 0.3s;
+    }
+
+    .banda-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 0px 25px rgba(255, 0, 76, 0.4);
+    }
+
+    .banda-imagem {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-bottom: 3px solid #ff004c;
+    }
+
+    .banda-conteudo {
+        padding: 20px;
+    }
+
+    .banda-titulo {
+        color: #ffd500;
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+        border-left: 4px solid #ff004c;
+        padding-left: 10px;
+    }
+
+    .banda-info {
+        color: #ccc;
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+    }
+
+    .banda-descricao {
+        color: #eee;
+        font-size: 0.95rem;
+    }
+
+    .destaque {
+        background: linear-gradient(135deg, #1a1a1a, #2a1a2a);
+        border: 1px solid #ff004c;
+    }
+
+    footer {
+        margin-top: 50px;
+        text-align: center;
+        padding: 20px;
+        background: #111;
+        color: #aaa;
+    }
+
+    /* Legenda das imagens */
+    .legenda-imagem {
+        color: #aaa;
+        font-style: italic;
+        margin-top: 8px;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+
+    .container-imagem {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .imagem-conteudo {
+        width: 100%;
+        max-width: 800px;
+        border-radius: 10px;
+        margin: 10px 0;
+        box-shadow: 0 0 20px rgba(255, 0, 76, 0.3);
+    }
+
+    @media (max-width: 768px) {
+        .grid-bandas {
+            grid-template-columns: 1fr;
+        }
+        
+        main {
+            padding: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Bandas Icônicas do Rock</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rock_classico.html">Rock Clássico</a>
+        <a href="rock_moderno.html">Rock Moderno</a>
+        <a href="bandas.html">Bandas Icônicas</a>
+        <a href="subgeneros.html">Subgêneros</a>
+        <a href="contato.html">Contatos</a>
+    </nav>
+</header>
+
+<main>
+    <h2>As Lendas que Moldaram o Rock</h2>
+    <p>Explore as bandas mais influentes e icônicas da história do rock, desde os pioneiros do heavy metal até os revolucionários do grunge. Cada uma dessas formações deixou um legado único que continua a inspirar novas gerações de músicos e fãs.</p>
+
+    <div class="grid-bandas">
+        <!-- Nirvana -->
+        <div class="banda-card destaque">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOpTFtJB42I_1IHWpt3Ji0fHu0YQkgrhTxWX5VyOH1pIpwqrw_rpOZRp4bC1b4yVKTAuzNaOzWGnjqIlqD1xL27I-FY-r4qFyO3xzJFwk&s=10" alt="Nirvana ao vivo" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">Nirvana</h3>
+                <p class="banda-info">Origem: Aberdeen, Washington, EUA (1987-1994) | Gênero: Grunge</p>
+                <p class="banda-descricao">Liderados pelo lendário Kurt Cobain, o Nirvana se tornou a banda símbolo do movimento grunge dos anos 90 e a voz de uma geração. Seu álbum "Nevermind", com o hit "Smells Like Teen Spirit", revolucionou a cena musical mundial e tornou-se um marco cultural. A banda é conhecida por suas letras cruas e som que misturava punk rock e rock alternativo [citation:2].</p>
+            </div>
+        </div>
+
+        <!-- Metallica -->
+        <div class="banda-card destaque">
+            <img src="https://www.92rockpop.com.br/wp-content/uploads/2024/05/metallica.png" alt="Metallica em concerto" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">Metallica</h3>
+                <p class="banda-info">Origem: Los Angeles, Califórnia, EUA (1981-presente) | Gênero: Heavy Metal/Thrash Metal</p>
+                <p class="banda-descricao">Uma das bandas de metal mais influentes e bem-sucedidas de todos os tempos, o Metallica ajudou a definir o thrash metal nos anos 80. Com álbuns icônicos como "Master of Puppets" e "Metallica" (The Black Album), a banda demonstrou uma evolução musical notável, mantendo sua intensidade característica enquanto alcançava sucesso comercial massivo.</p>
+            </div>
+        </div>
+
+        <!-- AC/DC -->
+        <div class="banda-card">
+            <img src="https://s2-g1.glbimg.com/gr7I-JX3RtmI5v4q4sBvd1U01KY=/0x0:2000x1270/1008x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/9/8/evEDBvSFy34YyNU5yENA/acdc.jpg" alt="AC/DC performance" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">AC/DC</h3>
+                <p class="banda-info">Origem: Sydney, Austrália (1973-presente) | Gênero: Hard Rock</p>
+                <p class="banda-descricao">Conhecidos por seus riffs de guitarra inconfundíveis e energia explosiva, o AC/DC se tornou sinônimo de rock and roll puro. Com os irmãos Young na liderança e os carismáticos vocalistas Bon Scott e posteriormente Brian Johnson, a banda criou hinos atemporais como "Highway to Hell" e "Back in Black". Continuam sendo uma das atrações ao vivo mais poderosas do mundo [citation:3].</p>
+            </div>
+        </div>
+
+        <!-- Iron Maiden -->
+        <div class="banda-card">
+            <img src="https://www.tenhomaisdiscosqueamigos.com/wp-content/uploads/2024/09/Iron-Maiden-Divulgacao.jpg" alt="Iron Maiden show" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">Iron Maiden</h3>
+                <p class="banda-info">Origem: Londres, Inglaterra (1975-presente) | Gênero: Heavy Metal</p>
+                <p class="banda-descricao">Com seu mascote Eddie e complexas composições épicas, o Iron Maiden elevou o heavy metal a novos patamares artísticos. Liderados pelo baixista Steve Harris e com a distintiva voz de Bruce Dickinson, a banda é conhecida por suas elaboradas produções ao vivo e letras que exploram literatura, história e temas fantásticos.</p>
+            </div>
+        </div>
+
+        <!-- Megadeth -->
+        <div class="banda-card">
+            <img src="https://rollingstone.com.br/wp-content/uploads/2025/10/megadeth-banda-2025-foto-ross-halfin.jpg" alt="Megadeth em performance" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">Megadeth</h3>
+                <p class="banda-info">Origem: Los Angeles, Califórnia, EUA (1983-presente) | Gênero: Thrash Metal</p>
+                <p class="banda-descricao">Fundada por Dave Mustaine após sua saída do Metallica, o Megadeth se tornou uma das "quatro grandes" do thrash metal. Conhecida por seus riffs técnicos complexos e letras politicamente carregadas, a banda produziu clássicos como "Peace Sells... But Who's Buying?" e "Rust in Peace", estabelecendo-se como pioneira do metal técnico.</p>
+            </div>
+        </div>
+
+        <!-- Pearl Jam -->
+        <div class="banda-card">
+            <img src="https://ogimg.infoglobo.com.br/rioshow/21995025-e7c-62b/FT1086A/760/Pearl-Jam.jpg" alt="Pearl Jam ao vivo" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">Pearl Jam</h3>
+                <p class="banda-info">Origem: Seattle, Washington, EUA (1990-presente) | Gênero: Grunge/Rock Alternativo</p>
+                <p class="banda-descricao">Junto com o Nirvana, o Pearl Jam definiu o movimento grunge de Seattle nos anos 90. Com o carismático vocalista Eddie Vedder, a banda trouxe um som mais orientado para o rock clássico em comparação com seus contemporâneos. Seu álbum de estreia "Ten" os tornou superstars globais, e eles mantiveram uma base de fãs dedicada ao longo de décadas [citation:1].</p>
+            </div>
+        </div>
+
+        <!-- Black Sabbath -->
+        <div class="banda-card">
+            <img src="https://www.headbangersnews.com.br/wp-content/uploads/2020/02/black-sabbath.jpg" alt="Black Sabbath ao vivo" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">Black Sabbath</h3>
+                <p class="banda-info">Origem: Birmingham, Inglaterra (1968-2017) | Gênero: Heavy Metal</p>
+                <p class="banda-descricao">Considerados os pais do heavy metal, o Black Sabbath revolucionou o rock com seu som pesado e letras obscuras. Formada por Tony Iommi, Ozzy Osbourne, Geezer Butler e Bill Ward, a banda criou clássicos como "Paranoid", "Iron Man" e "War Pigs". Seus primeiros álbuns definiram as bases do metal e influenciaram incontáveis bandas.</p>
+            </div>
+        </div>
+
+        <!-- Guns N' Roses -->
+        <div class="banda-card">
+            <img src="https://akamai.sscdn.co/uploadfile/letras/fotos/5/4/1/6/5416d9ee2db3cf86b60997a55820c41a.jpg" alt="Guns N' Roses performance" class="banda-imagem">
+            <div class="banda-conteudo">
+                <h3 class="banda-titulo">Guns N' Roses</h3>
+                <p class="banda-info">Origem: Los Angeles, EUA (1985) | Gênero: Hard Rock</p>
+                <p class="banda-descricao">Considerada uma das bandas mais perigosas do mundo em seu auge, o Guns N' Roses trouxe de volta a atitude crua do rock em plena era do glam metal. Com a formação clássica de Axl Rose, Slash, Izzy Stradlin, Duff McKagan e Steven Adler, lançaram "Appetite for Destruction", um dos álbuns de estreia mais vendidos da história.</p>
+            </div>
+        </div>
+
+<div class="banda-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROhZSihneZe4FC33hewtzAZJie0yTa5C_Kj1CbDNvI9yKNzfnv1bbVA1P7Jpin3pqTDif_feOvof8J9vKp3EJxh8R075lMpiJUPzu9vg&s=10" alt="Led Zeppelin em concerto" class="banda-imagem">
+    <div class="banda-conteudo">
+        <h3 class="banda-titulo">Led Zeppelin</h3>
+        <p class="banda-info">Origem: Londres, Inglaterra (1968-1980) | Gênero: Hard Rock/Blues Rock</p>
+        <p class="banda-descricao">Considerada uma das bandas mais influentes da história do rock, o Led Zeppelin redefiniu o gênero com sua poderosa mistura de blues, folk e rock. Com a formação lendária de Jimmy Page, Robert Plant, John Paul Jones e John Bonham, criaram álbuns atemporais como "Led Zeppelin IV" e músicas icônicas como "Stairway to Heaven". Seu legado continua vivo como padrão de excelência musical.</p>
+    </div>
+</div>
+
+<div class="banda-card destaque">
+    <img src="https://akamai.sscdn.co/tb/letras-blog/wp-content/uploads/2020/04/95d68ad-Pink-Floyd-1024x683.jpg" alt="Pink Floyd show com efeitos visuais" class="banda-imagem">
+    <div class="banda-conteudo">
+        <h3 class="banda-titulo">Pink Floyd</h3>
+        <p class="banda-info">Origem: Londres, Inglaterra (1965-1995, 2005, 2012-2014) | Gênero: Rock Progressivo</p>
+        <p class="banda-descricao">Mestres do rock progressivo e conceitual, o Pink Floyd é conhecido por suas composições complexas, letras filosóficas e shows visuais espetaculares. Álbuns como "The Dark Side of the Moon", "Wish You Were Here" e "The Wall" são marcos da música que exploram temas como a mente humana, a sociedade e o isolamento. A banda é uma das mais vendidas de todos os tempos.</p>
+    </div>
+</div>
+
+    </div>
+
+    <h3>A Diversidade do Rock Através das Gerações</h3>
+    <p>Desde os riffs pesados do Black Sabbath que deram origem ao heavy metal até a raw energy do grunge do Nirvana, essas bandas demonstram a incrível diversidade e poder de evolução do rock. Cada uma representou não apenas um som, mas uma atitude, uma filosofia e um momento cultural único que continua a ressoar através das décadas.</p>
+
+    <div class="container-imagem">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh74uB8IedjSrgqMlAeQhRPQVcZmpPuyKtSILg3wBWI-N7GhLJ_zOvSESlnOSfq4nQd7kZOjVYrI70GpWqvT65yx1JYZMVHrVK7PiOAUGTRisJVx0C7b1UuHPQ4-FnU0slz8NpMvIrz7rI/s1600/rsz_visao-phil.jpg" alt="Show de rock com multidão" class="imagem-conteudo">
+        <p class="legenda-imagem">O poder do rock de unir pessoas através da música - desde os estádios lotados dos anos 70 até os festivais modernos</p>
+    </div>
+
+    <h3>O Legado Duradouro</h3>
+    <p>O que torna essas bandas verdadeiramente icônicas é sua capacidade de transcender o tempo e continuar relevantes décadas após seu surgimento. Seja através de turnês esgotadas [citation:3], de arquivos históricos que preservam sua história [citation:2], ou de material oficial que mantém seu legado vivo [citation:1], sua música continua a inspirar novas gerações de fãs e músicos ao redor do mundo.</p>
+</main>
+
+<footer><p>Rock Web - 2025 | Celebrando a história do rock</p></footer>
+
+</body>
+</html>

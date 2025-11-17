@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Rock Moderno</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #0d0d0d;
+        color: #fff;
+        line-height: 1.6;
+    }
+
+    header {
+        background: linear-gradient(90deg, #ff004c, #6500ff);
+        padding: 25px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        color: #fff;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffd500;
+    }
+
+    main {
+        padding: 40px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #ffd500;
+        border-bottom: 2px solid #ff004c;
+        padding-bottom: 10px;
+        margin-top: 30px;
+    }
+
+    h2:first-of-type {
+        margin-top: 0;
+    }
+
+    h3 {
+        color: #ffd500;
+        margin-top: 25px;
+        margin-bottom: 15px;
+    }
+
+    h4 {
+        color: #ffd500;
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+
+    ul {
+        margin-bottom: 25px;
+        padding-left: 20px;
+    }
+
+    li {
+        margin-bottom: 10px;
+    }
+
+    strong {
+        color: #ffd500;
+    }
+
+    .bandas-destaque {
+        background: #1a1a1a;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0px 0px 15px rgba(255, 0, 76, 0.2);
+        margin-top: 30px;
+        border-left: 4px solid #ff004c;
+    }
+
+    .banda {
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #333;
+    }
+
+    .banda:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+
+    footer {
+        margin-top: 40px;
+        text-align: center;
+        padding: 20px;
+        background: #111;
+        color: #aaa;
+    }
+
+    /* Estilos para as imagens */
+    .imagem-conteudo {
+        width: 100%;
+        max-width: 800px;
+        border-radius: 10px;
+        margin: 20px 0;
+        box-shadow: 0 0 20px rgba(255, 0, 76, 0.3);
+        display: block;
+    }
+
+    .container-imagem {
+        text-align: center;
+        margin: 25px 0;
+    }
+
+    .legenda-imagem {
+        color: #aaa;
+        font-style: italic;
+        margin-top: 8px;
+        font-size: 0.9rem;
+    }
+
+    .duas-imagens {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin: 25px 0;
+    }
+
+    .duas-imagens img {
+        width: 100%;
+        border-radius: 8px;
+        box-shadow: 0 0 15px rgba(255, 0, 76, 0.2);
+    }
+
+    .colagem-bandas {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin: 25px 0;
+    }
+
+    .colagem-bandas img {
+        width: 100%;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(255, 0, 76, 0.2);
+        transition: transform 0.3s;
+    }
+
+    .colagem-bandas img:hover {
+        transform: scale(1.03);
+    }
+
+    @media (max-width: 768px) {
+        .duas-imagens, .colagem-bandas {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Rock Moderno</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rock_classico.html">Rock Clássico</a>
+        <a href="rock_moderno.html">Rock Moderno</a>
+        <a href="bandas.html">Bandas Icônicas</a>
+        <a href="subgeneros.html">Subgêneros</a>
+        <a href="contato.html">Contatos</a>
+    </nav>
+</header>
+
+<main>
+    <h2>A Revolução do Rock Contemporâneo</h2>
+    <p>O rock moderno representa a evolução e transformação do gênero a partir dos anos 90, incorporando influências diversas e adaptando-se às mudanças culturais e tecnológicas. Enquanto mantém a essência contestadora do rock, explora novas sonoridades, abordagens e formas de expressão que refletem o espírito do nosso tempo.</p>
+
+    <div class="container-imagem">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Show de rock moderno" class="imagem-conteudo">
+        <p class="legenda-imagem">A energia e atmosfera dos shows de rock moderno mantêm a essência do gênero enquanto incorporam novas tecnologias</p>
+    </div>
+
+    <h3>O Ponto de Virada: Anos 90</h3>
+    <p>O movimento grunge, liderado por bandas como Nirvana, Pearl Jam e Soundgarden, marcou o início do rock moderno ao rejeitar o excesso do rock dos anos 80 e trazer de volta a autenticidade e a intensidade emocional. Simultaneamente, o britpop com Oasis e Blur revitalizou o rock na Inglaterra, enquanto o rock alternativo ganhava força com bandas como Radiohead e R.E.M.</p>
+    
+    <div class="duas-imagens">
+        <div>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Guitarra grunge">
+            <p class="legenda-imagem">A estética despojada do grunge dos anos 90</p>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Público em show">
+            <p class="legenda-imagem">O público do rock moderno mantém a paixão das gerações anteriores</p>
+        </div>
+    </div>
+    
+    <p>Esta década testemunhou uma fragmentação saudável do gênero, com múltiplos subgêneros coexistindo e se influenciando mutuamente, criando um ecossistema musical mais diverso do que nunca.</p>
+
+    <h3>A Era Pós-2000: Diversificação e Fusão</h3>
+    <p>O novo milênio trouxe uma explosão de fusões entre o rock e outros gêneros. Bandas começaram a incorporar elementos eletrônicos, hip-hop, folk e até mesmo música clássica em suas composições. O garage rock revival com The Strokes e The White Stripes trouxe de volta a simplicidade e energia crua, enquanto o metalcore e post-hardcore atraíam uma nova geração de fãs.</p>
+    
+    <div class="container-imagem">
+        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Estúdio de gravação moderno" class="imagem-conteudo">
+        <p class="legenda-imagem">Estúdios modernos permitem experimentações sonoras antes impossíveis</p>
+    </div>
+    
+    <p>A ascensão da internet revolucionou a forma como o rock é produzido, distribuído e consumido, permitindo que bandas independentes alcançassem audiências globais sem a necessidade de grandes gravadoras.</p>
+
+    <h3>Subgêneros do Rock Moderno</h3>
+    <p>O rock contemporâneo se caracteriza por sua incrível diversidade de estilos:</p>
+    <ul>
+        <li><strong>Rock Alternativo:</strong> Arcade Fire, The Killers, Arctic Monkeys</li>
+        <li><strong>Indie Rock:</strong> Tame Impala, Vampire Weekend, Florence + The Machine</li>
+        <li><strong>Post-Rock:</strong> Godspeed You! Black Emperor, Mogwai, Explosions in the Sky</li>
+        <li><strong>Nu Metal/Rap Metal:</strong> Linkin Park, System of a Down, Rage Against the Machine</li>
+        <li><strong>Metalcore/Post-Hardcore:</strong> Bring Me The Horizon, A Day To Remember, Paramore</li>
+        <li><strong>Rock Eletrônico:</strong> Twenty One Pilots, Imagine Dragons, MGMT</li>
+    </ul>
+
+    <div class="container-imagem">
+        <div class="colagem-bandas">
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNK5WEGcbiAQU3HADfdXCXRplTI9jkIxpz5iikgUz5Mb6EIwCnkBxAc3209__EsXnHZ4gCE72v4zmU73lJifkSofiQ-Nh38FEOONNZp3g&s=10" alt="Linkin Park">
+                <p class="legenda-imagem">Linkin Park - Pioneiros do nu metal e rap metal</p>
+            </div>
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS47ROiIFOnlshK85Os3IKxLaCpukkjq2ZLOYWmkWJSTFNZ8LxMhfcgudG5JcFwZ_56cQjavoEysXObPDe4iJ9IhF4cf8CYP7MYCakZqKw&s=10" alt="Twenty One Pilots">
+                <p class="legenda-imagem">Twenty One Pilots - Fusão de rock, pop e eletrônico</p>
+            </div>
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSMYc11ll4HxtETRn07vrLtUdEPQDZh11JhXo13ka6o3QX5kPoog-r8ITgzZj2lWBph0vca5wg4g1j65QF2crjUu57PWGxXG6oWMVaOA&s=10" alt="Tame Impala">
+                <p class="legenda-imagem">Tame Impala - Rock psicodélico com produção moderna</p>
+            </div>
+            <div>
+                <img src="https://rollingstone.com.br/wp-content/uploads/2024/12/system-of-a-down-foto-clemente-ruiz.jpg" alt="System of a Down">
+                <p class="legenda-imagem">System of a Down - Metal alternativo com letras políticas</p>
+            </div>
+        </div>
+        <p class="legenda-imagem">A diversidade de artistas como Linkin Park, Twenty One Pilots, Tame Impala e System of a Down representa a variedade de subgêneros do rock moderno</p>
+    </div>
+
+    <h3>Características do Rock Moderno</h3>
+    <p>O rock moderno se distingue por várias características marcantes:</p>
+    <ul>
+        <li>Fusão com elementos eletrônicos e digitais</li>
+        <li>Produção mais limpa e polida, mas mantendo a intensidade</li>
+        <li>Letras que abordam ansiedades modernas, identidade e questões sociais contemporâneas</li>
+        <li>Experimentação com estruturas musicais não convencionais</li>
+        <li>Uso intensivo de tecnologia tanto na criação quanto na performance</li>
+        <li>Abordagem mais eclética e menos purista em relação às influências</li>
+    </ul>
+
+    <h3>O Rock na Era Digital</h3>
+    <p>A internet transformou radicalmente a cena do rock. Plataformas como YouTube, Spotify e Bandcamp permitiram que artistas independentes alcançassem sucesso global sem o apoio de grandes gravadoras. As redes sociais criaram conexões diretas entre artistas e fãs, enquanto o crowdfunding possibilitou o financiamento de projetos de forma colaborativa.</p>
+    
+    <div class="duas-imagens">
+        <div>
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Produção musical digital">
+            <p class="legenda-imagem">Produção musical com tecnologia digital</p>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Home studio">
+            <p class="legenda-imagem">Home studios democratizaram a produção musical</p>
+        </div>
+    </div>
+    
+    <p>Esta democratização trouxe uma renovação constante ao gênero, com novas vozes e perspectivas emergindo continuamente de todos os cantos do mundo.</p>
+
+    <h3>O Futuro do Rock</h3>
+    <p>Enquanto alguns anunciam a "morte do rock", o gênero continua se reinventando. A cena underground permanece vibrante, e artistas continuam a encontrar novas formas de expressão dentro do espectro rock. A fusão com outros gêneros, a exploração de novas tecnologias e a resposta às urgências sociais contemporâneas garantem que o rock mantenha sua relevância como forma de expressão artística e cultural.</p>
+
+    <div class="container-imagem">
+        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="DJ no palco" class="imagem-conteudo">
+        <p class="legenda-imagem">A fusão entre rock e elementos eletrônicos representa uma das direções do gênero</p>
+    </div>
+
+    <div class="bandas-destaque">
+        <h3>Bandas Representativas do Rock Moderno</h3>
+        
+        <div class="banda">
+            <h4>Arctic Monkeys</h4>
+            <p>Líderes do garage rock revival, os Arctic Monkeys evoluíram de um som cru e energético para experimentações mais atmosféricas, demonstrando a maturação do rock moderno.</p>
+        </div>
+        
+        <div class="banda">
+            <h4>Twenty One Pilots</h4>
+            <p>Mestres na fusão de rock, pop, eletrônico e hip-hop, representam a abordagem sem fronteiras do rock contemporâneo, alcançando sucesso massivo com seu ecletismo.</p>
+        </div>
+        
+        <div class="banda">
+            <h4>Bring Me The Horizon</h4>
+            <p>Da cena metalcore à experimentação com pop e eletrônico, sua trajetória exemplifica a evolução e hibridização do rock pesado no século XXI.</p>
+        </div>
+        
+        <div class="banda">
+            <h4>Tame Impala</h4>
+            <p>Projeto de Kevin Parker que funde rock psicodélico com produção eletrônica sofisticada, demonstrando como o rock pode se reinventar mantendo suas raízes.</p>
+        </div>
+    </div>
+</main>
+
+<footer><p>Rock Web - 2025</p></footer>
+
+</body>
+</html>
